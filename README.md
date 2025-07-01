@@ -70,9 +70,9 @@ Busco integrar equipes onde eu possa aplicar meus conhecimentos em infraestrutur
 ## 📫 Como me encontrar
 
 <p align="center">
-  <a href="mailto:almeidaloha11@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="mailto:almeidaloha11@gmail.com?subject=Contato%20via%20GitHub">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
   <a href="https://www.linkedin.com/in/lohafraga-dev" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -82,5 +82,5 @@ Busco integrar equipes onde eu possa aplicar meus conhecimentos em infraestrutur
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e1e,100:111111&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A0DAD,100:8A2BE2&height=120&section=footer"/>
 </p>
