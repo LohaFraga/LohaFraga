@@ -72,43 +72,50 @@ Gestão integrada · Arquitetura modular · Identidade adaptável
 
 Sou criador e mantenedor do Proteus ERP, um projeto colaborativo que explora a gestão empresarial modular, a separação de responsabilidades, a integração de processos de negócio e a adaptabilidade a diferentes organizações.
 
-<table width="100%">
-  <tr>
-    <th align="center" width="50%">Protótipo funcional</th>
-    <th align="center" width="50%">Arquitetura planejada</th>
-  </tr>
-  <tr>
-    <td align="center" valign="middle">
-      <p align="center">
-        <img height="52" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" />
+<div align="center">
+
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center" width="310">Protótipo funcional</th>
+      <th align="center" width="310">Arquitetura planejada</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle" width="310">
+        <img width="46" height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" />
         &nbsp;&nbsp;
-        <img height="52" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" />
+        <img width="46" height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" />
+        <br />
+        <img width="46" height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" />
         &nbsp;&nbsp;
-        <img height="52" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" />
+        <img width="46" height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" alt="Go" />
+        <br /><br />
+        HTML · CSS · JavaScript<br />
+        MVC · Inicializador local em Go
+      </td>
+      <td align="center" valign="middle" width="310">
+        <img width="46" height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" />
         &nbsp;&nbsp;
-        <img height="52" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" alt="Go" />
-      </p>
-      <p align="center">HTML · CSS · JavaScript<br />MVC · Inicializador local em Go</p>
-    </td>
-    <td align="center" valign="middle">
-      <p align="center">
-        <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" />
+        <img width="46" height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot" />
         &nbsp;&nbsp;
-        <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot" />
+        <img width="46" height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" />
+        <br />
+        <img width="46" height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" />
         &nbsp;&nbsp;
-        <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" />
-      </p>
-      <p align="center">
-        <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" />
+        <img width="46" height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" />
         &nbsp;&nbsp;
-        <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt="Vite" />
-        &nbsp;&nbsp;
-        <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" />
-      </p>
-      <p align="center">Java · Spring Boot · PostgreSQL<br />React · TypeScript · Vite</p>
-    </td>
-  </tr>
+        <img width="46" height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt="Vite" />
+        <br /><br />
+        Java · Spring Boot · PostgreSQL<br />
+        React · TypeScript · Vite
+      </td>
+    </tr>
+  </tbody>
 </table>
+
+</div>
 
 **Processo de desenvolvimento**
 
