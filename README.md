@@ -1,160 +1,105 @@
 <div align="center">
-  <!-- Imagem capsule render roxa escura -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A0DAD,100:8A2BE2&height=180&section=header&text=Lohã%20Almeida%20Fraga%20da%20Silva&fontSize=30&fontColor=FFFFFF&animation=fadeIn" alt="Cabeçalho" />
 
-  <!-- Animação de carregamento com sombra roxa -->
-  <p align="center" style="text-shadow: 0 0 10px #8A2BE2;">
-    <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.herokuapp.com?font=MS+Sans+Serif&size=18&pause=1000&color=8A2BE2&center=true&width=435&lines=Iniciando+LohaOS...;Carregando+habilidades...;Compilando+paixão+por+tecnologia...;Sistema+Pronto.+Execute+um+comando." alt="Typing SVG" />
-    </a>
-  </p>
-</div>
+# Lohã Almeida Fraga da Silva
 
-<br>
+**Desenvolvedor de Sistemas** · Graduando em Ciência da Computação
 
-<!-- Terminal Window estilizado roxo escuro -->
-<div style="border: 1px solid #6A0DAD; background-color: #1b1b3a; border-radius: 8px; padding: 20px; max-width: 800px; margin: auto; font-family: 'Fira Code', monospace; color: #c8c8ff;">
+São Leopoldo, RS · Brasil
 
-  <!-- Terminal Header com bolinhas coloridas e nome -->
-  <div style="display: flex; align-items: center; padding-bottom: 15px; border-bottom: 1px solid #333; margin-bottom: 15px;">
-    <span style="height: 12px; width: 12px; border-radius: 50%; background-color: #ff5f56; margin-right: 8px;"></span>
-    <span style="height: 12px; width: 12px; border-radius: 50%; background-color: #ffbd2e; margin-right: 8px;"></span>
-    <span style="height: 12px; width: 12px; border-radius: 50%; background-color: #27c93f;"></span>
-  </div>
-
-  <div align="center">
-    <p style="margin: 0; line-height: 1.5; font-family: 'Courier New', monospace; font-size: 16px; text-shadow: 0 0 5px #8A2BE2;">
-      <span style="color: #a5baff;">loha@github</span><span style="color: #b9d3a8;">:</span><span style="color: #9ecaff;">~</span>$ whoami
-    </p>
-  </div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4A1942?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lohafraga-dev)
+[![E-mail](https://img.shields.io/badge/E--mail-2E1C2B?style=flat-square&logo=gmail&logoColor=white)](mailto:almeidaloha11@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-2E1C2B?style=flat-square&logo=github&logoColor=white)](https://github.com/LohaFraga)
 
 </div>
 
 ---
 
-<div align="center">
-  <p style="font-size: 18px; color: #FFFFFF; margin: 10px 0;">
-    <img src="https://api.iconify.design/mdi:hand-wave.svg?color=white" width="24" height="24" alt="Saúde" style="vertical-align: middle;">
-    <strong>Saudações, sou Lohã Almeida Fraga da Silva</strong>
-  </p>
-</div>
+## Sobre mim
 
-<div align="center">
-  <p style="font-size: 16px; color: #FFFFFF; margin: 10px 0;">
-    <img src="https://api.iconify.design/mdi:school.svg?color=white" width="20" height="20" alt="Formação" style="vertical-align: middle;">
-    <strong>Técnico em Tecnologia da Informação para a Internet</strong> com foco em <strong style="color: #8A2BE2;">redes</strong>, <strong style="color: #8A2BE2;">infraestrutura</strong> e <strong style="color: #8A2BE2;">desenvolvimento web</strong>.
-  </p>
-</div>
+Sou técnico em Informática para Internet e estudante de Ciência da Computação na Universidade Feevale. Minha trajetória combina desenvolvimento de sistemas, sustentação de ERP, análise de dados, testes de software e infraestrutura de TI.
 
-<br>
+Interesso-me especialmente por engenharia de software: entender o problema, modelar a solução, organizar responsabilidades e acompanhar a evolução do sistema. Tenho formação prática em programação orientada a objetos, arquitetura de aplicações, levantamento de requisitos e modelagem de dados.
 
-<div align="center">
-  <h3 style="color: #FFFFFF; display: flex; align-items: center; justify-content: center; gap: 8px;">
-    <img src="https://api.iconify.design/mdi:tools.svg?color=white" width="20" height="20" alt="Tecnologias">
-    Tecnologias que Trabalhei:
-  </h3>
-</div>
+Busco uma oportunidade em desenvolvimento de software para contribuir com essa experiência e aprofundar minha prática em engenharia de sistemas.
 
-<div align="center" style="color: #FFFFFF; font-size: 14px; line-height: 1.8;">
-  <p style="margin: 5px 0;">
-    <img src="https://api.iconify.design/mdi:web.svg?color=%238A2BE2" width="16" height="16" alt="Frontend" style="vertical-align: middle;">
-    <strong>Frontend:</strong> HTML5 | CSS3 | JavaScript
-  </p>
-  <p style="margin: 5px 0;">
-    <img src="https://api.iconify.design/mdi:server.svg?color=%238A2BE2" width="16" height="16" alt="Backend" style="vertical-align: middle;">
-    <strong>Backend:</strong> PHP | Laravel | Node.js | Java (Jsp)
-  </p>
-  <p style="margin: 5px 0;">
-    <img src="https://api.iconify.design/mdi:database.svg?color=%238A2BE2" width="16" height="16" alt="Banco de Dados" style="vertical-align: middle;">
-    <strong>Banco de Dados:</strong> SQL | MySQL | XAMPP
-  </p>
-  <p style="margin: 5px 0;">
-    <img src="https://api.iconify.design/mdi:server-network.svg?color=%238A2BE2" width="16" height="16" alt="Servidores" style="vertical-align: middle;">
-    <strong>Servidores:</strong> Apache | Configuração de Hosts Virtuais
-  </p>
-  <p style="margin: 5px 0;">
-    <img src="https://api.iconify.design/mdi:cellphone.svg?color=%238A2BE2" width="16" height="16" alt="Mobile" style="vertical-align: middle;">
-    <strong>Mobile:</strong> Flutter | Kotlin (Android)
-  </p>
-  <p style="margin: 5px 0;">
-    <img src="https://api.iconify.design/mdi:router-wireless.svg?color=%238A2BE2" width="16" height="16" alt="Redes" style="vertical-align: middle;">
-    <strong>Redes & Infra:</strong> Cisco | Configuração de IP/DNS | Cabeamento 
-  </p>
-</div>
+## Experiência profissional
 
-<br>
+### Prefeitura Municipal de Novo Hamburgo
+**Estágio em TI · Diretoria-Geral de Transformação Digital (DGTD)** | 2025 — atual
 
-<div align="center">
-  <p style="font-size: 15px; color: #E8E8FF; line-height: 1.7; margin: 0; background: rgba(138, 43, 226, 0.1); padding: 15px; border-radius: 10px; border: 1px solid #8A2BE2;">
-    <strong style="color: #8A2BE2;">💼 Destaque:</strong> 
-    Nos meus projetos, aplico <strong>boas práticas</strong> de organização, 
-    <strong>versionamento</strong> e <strong>documentação</strong>, buscando 
-    soluções <strong>eficientes e escaláveis</strong>.
-  </p>
-</div>
+- Sustentação do ERP Atende.Net (IPM), gestão de usuários, permissões e parametrizações.
+- Investigação de falhas com SQL e PostgreSQL, validação de dados e consultas pontuais a logs.
+- Customização de relatórios com Eclipse BIRT e XML.
+- Testes manuais e retestes de sistemas PHP/CodeIgniter, documentação de bugs e evidências.
 
----
+### Prefeitura Municipal de Esteio
+**Estágio em TI · Suporte e infraestrutura** | 2024 — 2025
 
-<div align="center">
- <h2 style="color: #FFFFFF; text-shadow: 0 0 10px #8A2BE2; display: flex; justify-content: center; align-items: center; gap: 10px;">
-    <img src="https://api.iconify.design/mdi:star.svg?color=white" width="30" height="30" alt="Tech Stacks">
-    Minhas Tech Stacks Principais
-  </h2>
-</div>
+- Suporte a usuários, diagnóstico de falhas de hardware e software e manutenção de equipamentos.
+- Apoio a redes locais, TCP/IP, DHCP e configuração de switches Cisco.
 
-<h3 style="color: #FFFFFF; display: flex; align-items: center; justify-content: center; gap: 8px;">
-  <img src="https://api.iconify.design/mdi:monitor.svg?color=white" width="24" height="24" alt="Front-End">
-  Front-End
-</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-%23E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-%231572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>
+## Projeto em destaque
 
-<h3 style="color: #FFFFFF; display: flex; align-items: center; justify-content: center; gap: 8px;">
-  <img src="https://api.iconify.design/mdi:server.svg?color=white" width="24" height="24" alt="Back-End">
-  Back-End
-</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/PHP-%23777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Laravel-%23FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-%2300758F?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+### Proteus ERP
 
-<h3 style="color: #FFFFFF; display: flex; align-items: center; justify-content: center; gap: 8px;">
-  <img src="https://api.iconify.design/mdi:gear.svg?color=white" width="24" height="24" alt="DevOps">
-  DevOps / Ferramentas
-</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Bash_Scripting-121011?style=for-the-badge&logo=gnu-bash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-FF5F00?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=181717"/>
-</p>
+![Em desenvolvimento](https://img.shields.io/badge/Estado-Prot%C3%B3tipo%20funcional-893168?style=flat-square)
+![Projeto colaborativo](https://img.shields.io/badge/Projeto-Colaborativo-2E1C2B?style=flat-square)
+
+Sou o criador e mantenedor do **Proteus ERP**, uma plataforma de gestão empresarial modular com proposta White Label. O projeto explora a integração de processos de negócio, a separação de responsabilidades e a evolução de módulos de forma colaborativa.
+
+| Etapa | Tecnologias |
+| :--- | :--- |
+| Protótipo atual | HTML, CSS, JavaScript, MVC e Go (inicializador local) |
+| Front-end planejado | React, TypeScript e Vite |
+| Back-end planejado | Java e Spring Boot |
+| Persistência planejada | PostgreSQL |
+
+O trabalho abrange levantamento de requisitos, arquitetura, desenvolvimento, documentação técnica, versionamento e testes de regressão. O protótipo utiliza dados demonstrativos; a arquitetura de produção ainda está em evolução.
+
+## Conhecimentos técnicos
+
+**Experiência prática e profissional**
+
+![SQL](https://img.shields.io/badge/SQL-2E1C2B?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2E1C2B?style=flat-square&logo=postgresql&logoColor=white)
+![XML](https://img.shields.io/badge/XML-2E1C2B?style=flat-square)
+![Git](https://img.shields.io/badge/Git-2E1C2B?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-2E1C2B?style=flat-square&logo=linux&logoColor=white)
+
+| Área | Conhecimentos |
+| :--- | :--- |
+| Sustentação e QA | ERP, investigação de problemas, testes manuais, retestes e documentação de defeitos |
+| Desenvolvimento e formação prática | Java, PHP, JavaScript, Python, Kotlin, Dart, HTML e CSS |
+| Tecnologias utilizadas em projetos acadêmicos | Java Web (JSP/Servlets), Laravel, Bootstrap e Flutter |
+| Banco de dados e relatórios | SQL, PostgreSQL, modelagem relacional, Eclipse BIRT e XML |
+| Engenharia de software | POO, MVC, arquitetura em camadas e cliente-servidor, requisitos, UML e BPMN |
+| Ferramentas | Git, GitHub, Linux, Maven, Composer e npm |
+
+**Em aprofundamento**
+
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4A1942?style=flat-square&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-4A1942?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-4A1942?style=flat-square&logo=typescript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-4A1942?style=flat-square&logo=docker&logoColor=white)
+
+Atualmente estudo desenvolvimento front-end com React e TypeScript e desenvolvimento back-end com Spring Boot, JPA, APIs REST e fundamentos de segurança e implantação.
+
+## Formação
+
+| Instituição | Formação |
+| :--- | :--- |
+| Universidade Feevale | Bacharelado em Ciência da Computação · 2026 — em andamento |
+| QI Faculdade e Escola Técnica | Técnico em Informática para Internet · concluído em 2025 |
+| Uninter | Disciplinas cursadas em Análise e Desenvolvimento de Sistemas · 2025 |
+
+**Cursos em andamento:** Formação Front-end (HTML, CSS, JavaScript, React e TypeScript) e Spring Boot Expert (JPA, APIs REST, JWT, OAuth2, Docker e AWS) — Udemy.
+
+**Inglês:** avançado.
 
 ---
 
-## 🚀 Em busca de oportunidades como Desenvolvedor
+<div align="center">
 
-Sou entusiasta de tecnologia e apaixonado por resolver problemas complexos. Tenho experiência em infraestrutura de redes e desenvolvimento web, e busco integrar equipes que me desafiem a crescer e a contribuir com soluções inovadoras. Estou pronto para transformar ideias em resultados reais e acelerar minha evolução profissional na área de TI.
+<sub>Desenvolvimento de sistemas · Engenharia de software · Aprendizado contínuo</sub>
 
----
-
-## 📫 Como me encontrar
-
-<p align="center">
-  <a href="mailto:almeidaloha11@gmail.com?subject=Contato%20via%20GitHub">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/lohafraga-dev" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/LohaFraga" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A0DAD,100:8A2BE2&height=120&section=footer"/>
-</p>
+</div>
