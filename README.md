@@ -74,19 +74,38 @@ Sou criador e mantenedor do Proteus ERP, um projeto colaborativo que explora a g
 
 <table width="100%">
   <tr>
-    <th width="50%">Protótipo funcional</th>
-    <th width="50%">Arquitetura planejada</th>
+    <th align="center" width="50%">Protótipo funcional</th>
+    <th align="center" width="50%">Arquitetura planejada</th>
   </tr>
   <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=html,css,js,go&theme=dark" alt="HTML, CSS, JavaScript e Go" /><br /><br />
-      HTML · CSS · JavaScript<br />
-      MVC · Inicializador local em Go
+    <td align="center" valign="middle">
+      <p align="center">
+        <img height="52" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" />
+        &nbsp;&nbsp;
+        <img height="52" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" />
+        &nbsp;&nbsp;
+        <img height="52" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" />
+        &nbsp;&nbsp;
+        <img height="52" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" alt="Go" />
+      </p>
+      <p align="center">HTML · CSS · JavaScript<br />MVC · Inicializador local em Go</p>
     </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=java,spring,react,ts,vite,postgres&theme=dark&perline=3" alt="Java, Spring Boot, React, TypeScript, Vite e PostgreSQL" /><br /><br />
-      Java · Spring Boot · PostgreSQL<br />
-      React · TypeScript · Vite
+    <td align="center" valign="middle">
+      <p align="center">
+        <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" />
+        &nbsp;&nbsp;
+        <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot" />
+        &nbsp;&nbsp;
+        <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" />
+      </p>
+      <p align="center">
+        <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" />
+        &nbsp;&nbsp;
+        <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt="Vite" />
+        &nbsp;&nbsp;
+        <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" />
+      </p>
+      <p align="center">Java · Spring Boot · PostgreSQL<br />React · TypeScript · Vite</p>
     </td>
   </tr>
 </table>
